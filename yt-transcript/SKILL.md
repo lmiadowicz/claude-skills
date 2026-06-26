@@ -206,7 +206,7 @@ Capture output as `CLEAN_TEXT`.
 
 If `--no-clean` was passed, skip the Python conversion and use raw SRT content instead.
 
-## Step 6: Extract Key Insights with Claude
+## Step 6: Extract Key Insights with Codex
 
 Before building the note, analyze `CLEAN_TEXT` to extract a structured insights section. Do this yourself — read the transcript and synthesize:
 

@@ -226,8 +226,8 @@ Show the research plan to the user briefly, then proceed immediately.
 **CRITICAL: Spawn ALL agents in a SINGLE message with multiple Agent tool calls. This enables true parallel execution. Do NOT spawn them one by one.**
 
 **Model assignment (non-negotiable):**
-- ALL research sub-agents → claude-haiku-4-5-20251001
-- Synthesis agent (Step 5) → claude-sonnet-4-6
+- ALL research sub-agents → Codex-haiku-4-5-20251001
+- Synthesis agent (Step 5) → Codex-sonnet-4-6
 Do NOT use Sonnet for data collection agents. This preserves the weekly Sonnet quota.
 
 For each angle, invoke the Agent tool. The prompt below is a TEMPLATE — adapt it per angle but ALWAYS include the full language/quality rules:
@@ -236,7 +236,7 @@ For each angle, invoke the Agent tool. The prompt below is a TEMPLATE — adapt 
 Agent(
   subagent_type="general-purpose",
   description="Research: [short angle title]",
-  model="claude-haiku-4-5-20251001",
+  model="Codex-haiku-4-5-20251001",
   run_in_background=true,
   prompt="
     You are a deep research agent. Your job is to thoroughly investigate one specific angle of a larger research topic, then write a well-structured, clearly written findings document.
@@ -414,7 +414,7 @@ Build the list of all findings files, then spawn the synthesizer in the FOREGROU
 Agent(
   subagent_type="general-purpose",
   description="Synthesize final report",
-  model="claude-sonnet-4-6",
+  model="Codex-sonnet-4-6",
   prompt="
     HARD CONSTRAINT: You have NO access to the web. Do NOT call WebSearch or WebFetch under any circumstances. Your ONLY inputs are the findings .md files listed below. Read them all with the Read tool, then write the report.
 

@@ -140,7 +140,7 @@ Research categories resolved ({N} total):
 <step name="enterprise_filter">
 ## Step 3: Enterprise Tier Filter
 
-Spawn ALL filter agents in ONE message. model=claude-haiku-4-5-20251001, run_in_background=true.
+Spawn ALL filter agents in ONE message. model=Codex-haiku-4-5-20251001, run_in_background=true.
 
 Each agent checks ONE competitor:
 
@@ -176,7 +176,7 @@ If zero pass: stop and inform user.
 <step name="source_discovery">
 ## Step 4: Source Discovery
 
-Spawn ALL discovery agents in ONE message. model=claude-haiku-4-5-20251001, run_in_background=true.
+Spawn ALL discovery agents in ONE message. model=Codex-haiku-4-5-20251001, run_in_background=true.
 
 Each agent discovers sources for ONE competitor using only WebSearch:
 
@@ -226,7 +226,7 @@ Starting deep research...
 <step name="deep_research">
 ## Step 5: Deep Research — Parallel Agents
 
-**CRITICAL: Spawn ALL research agents in ONE message. model=claude-haiku-4-5-20251001, run_in_background=true.**
+**CRITICAL: Spawn ALL research agents in ONE message. model=Codex-haiku-4-5-20251001, run_in_background=true.**
 
 One agent per qualified competitor. This is DEEP research — minimum 20 WebSearch calls and 12 WebFetch calls per agent. Do not cut corners. Extract specific quotes, dates, user counts, version numbers. Every claim must have a source URL.
 
@@ -630,7 +630,7 @@ Starting synthesis and OST...
 <step name="synthesis_ost">
 ## Step 7: Synthesis Agent — Opportunity Solution Tree
 
-Spawn ONE synthesis agent in the FOREGROUND (wait for result). model=claude-sonnet-4-6.
+Spawn ONE synthesis agent in the FOREGROUND (wait for result). model=Codex-sonnet-4-6.
 
 ```
 HARD CONSTRAINT: You have NO access to the web. Do NOT call WebSearch or WebFetch under any circumstances. Your ONLY inputs are the competitor files listed below. Read them all with the Read tool, then write the synthesis.
